@@ -48,3 +48,9 @@ The first command recalculates the electronic phases at the supplied coordinates
 - The ultrasound measurements are from Kiefer, Watzl, Burgholzer, Ryzy, and Grünsteidl, *Journal of Applied Physics* **137**, 114502 (2025). The eight source scans are available under CC BY 4.0. The figure here uses a new Fourier reduction and modal overlays. [Article](https://doi.org/10.1063/5.0250494) · [Measurement deposit](https://zenodo.org/records/13828765)
 - The published material parameters in `data/material.json` come from Kiefer and Grünsteidl's GEW piezo plate v1.1.1. The accompanying ISC notice is in `data/ISC-LICENSE.txt`. [Software deposit](https://zenodo.org/records/15066462)
 - The crystallographic starting coordinates are from the Hsu et al. X-ray refinement, deposited as the public-domain COD entry 2101845. [Structure file](https://cod.psdi.ac.uk/2101845.cif)
+
+## Software license
+
+The repository owner's original software and documentation are licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE). Use of that material outside the permitted purposes requires separate permission from the owner.
+
+The material parameters in `data/material.json` retain the [upstream ISC license](data/ISC-LICENSE.txt). The public-domain COD structure in `data/crystal/2101845.cif` carries its original attribution to Hsu et al. The ultrasound scans are licensed under CC BY 4.0.
